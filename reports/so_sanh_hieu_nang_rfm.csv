@@ -1,7 +1,7 @@
 ﻿Ty_le,Cong_cu,Trang_thai,TB_giay,Min_giay,Max_giay,Cac_lan_chay,So_khach,Cau_hinh_may
-10%,PySpark,OK,0.795,0.662,0.988,"[0.988, 0.662, 0.734]",565117,"CPU ..., RAM ... GB"
-10%,pandas,OK,1.352,0.436,3.138,"[3.138, 0.481, 0.436]",565117,"CPU ..., RAM ... GB"
-50%,PySpark,OK,1.068,0.684,1.826,"[0.684, 1.826, 0.693]",914634,"CPU ..., RAM ... GB"
-50%,pandas,OK,2.092,2.038,2.192,"[2.192, 2.047, 2.038]",914634,"CPU ..., RAM ... GB"
-100%,PySpark,OK,0.682,0.642,0.731,"[0.672, 0.731, 0.642]",1007704,"CPU ..., RAM ... GB"
-100%,pandas,OK,4.17,3.862,4.466,"[4.466, 4.183, 3.862]",1007704,"CPU ..., RAM ... GB"
+10%,PySpark,OK,1.578,0.876,2.834,"[2.834, 1.024, 0.876]",565117,"12th Gen Intel(R) Core(TM) i5-12500H (16 luồng), RAM 16 GB"
+10%,pandas,OK,0.905,0.531,1.653,"[1.653, 0.532, 0.531]",565117,"12th Gen Intel(R) Core(TM) i5-12500H (16 luồng), RAM 16 GB"
+50%,PySpark,OK,0.735,0.656,0.789,"[0.789, 0.76, 0.656]",914634,"12th Gen Intel(R) Core(TM) i5-12500H (16 luồng), RAM 16 GB"
+50%,pandas,OK,2.047,1.96,2.156,"[2.156, 2.025, 1.96]",914634,"12th Gen Intel(R) Core(TM) i5-12500H (16 luồng), RAM 16 GB"
+100%,PySpark,OK,0.632,0.613,0.649,"[0.649, 0.613, 0.633]",1007704,"12th Gen Intel(R) Core(TM) i5-12500H (16 luồng), RAM 16 GB"
+100%,pandas,OK,3.453,3.405,3.537,"[3.537, 3.418, 3.405]",1007704,"12th Gen Intel(R) Core(TM) i5-12500H (16 luồng), RAM 16 GB"
