@@ -1,0 +1,37 @@
+﻿cluster,product_group_name,count,pct,ten_phan_khuc
+0,Garment Upper body,983173,39.03989866501481,Ngủ đông / đã rời bỏ
+0,Garment Lower body,536793,21.315012031544086,Ngủ đông / đã rời bỏ
+0,Underwear,251533,9.98788903977954,Ngủ đông / đã rời bỏ
+0,Garment Full body,243263,9.659503331506762,Ngủ đông / đã rời bỏ
+0,Swimwear,211119,8.383127248469254,Ngủ đông / đã rời bỏ
+0,Accessories,128262,5.093035999332905,Ngủ đông / đã rời bỏ
+0,Socks & Tights,70295,2.7912785203186177,Ngủ đông / đã rời bỏ
+0,Shoes,46647,1.8522621685369167,Ngủ đông / đã rời bỏ
+0,Nightwear,33231,1.3195387511018988,Ngủ đông / đã rời bỏ
+0,Unknown,12085,0.47987198119425983,Ngủ đông / đã rời bỏ
+0,Bags,1114,0.04423478585439846,Ngủ đông / đã rời bỏ
+0,Items,616,0.024460168838697893,Ngủ đông / đã rời bỏ
+0,Furniture,106,0.004209055027438274,Ngủ đông / đã rời bỏ
+0,Cosmetic,41,0.001628030718160087,Ngủ đông / đã rời bỏ
+0,Stationery,38,0.0015089065192703244,Ngủ đông / đã rời bỏ
+0,Garment and Shoe care,38,0.0015089065192703244,Ngủ đông / đã rời bỏ
+0,Underwear/nightwear,26,0.0010324097237112747,Ngủ đông / đã rời bỏ
+1,Garment Upper body,5041500,38.97483090999794,VIP trung thành
+1,Garment Lower body,2846553,22.00613346253047,VIP trung thành
+1,Garment Full body,1568472,12.125544180713337,VIP trung thành
+1,Underwear,1091214,8.435957777769017,VIP trung thành
+1,Swimwear,944557,7.3021817633353026,VIP trung thành
+1,Accessories,655078,5.064277354529334,VIP trung thành
+1,Shoes,283762,2.1937074221328645,VIP trung thành
+1,Socks & Tights,276906,2.140705053647504,VIP trung thành
+1,Nightwear,151434,1.170706048601533,VIP trung thành
+1,Unknown,65949,0.509838564650095,VIP trung thành
+1,Bags,4919,0.03802780784414953,VIP trung thành
+1,Items,3657,0.028271537565776547,VIP trung thành
+1,Furniture,427,0.0033010518295287354,VIP trung thành
+1,Cosmetic,254,0.0019636233365346576,VIP trung thành
+1,Garment and Shoe care,241,0.0018631229295466634,VIP trung thành
+1,Stationery,191,0.0014765829026697624,VIP trung thành
+1,Underwear/nightwear,131,0.001012734870417481,VIP trung thành
+1,Interior textile,21,0.00016234681128829848,VIP trung thành
+1,Fun,5,3.865400268769011e-05,VIP trung thành
